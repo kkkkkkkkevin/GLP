@@ -1,0 +1,86 @@
+<view class="campaign-list-container">
+    <datwyler-logo parent-container-class="parent-logo-container"></datwyler-logo>
+
+    <view class="title-container">
+        <view class="title">P.E.R.F.E.C.T. 全球网络研讨会</view>
+        <view class="title-bar"></view>
+    </view>
+
+    <view class="banner-container">
+        <image
+            class="banner"
+            mode="aspectFit"
+            src="{{bannerSrc}}"
+        />
+    </view>
+
+    <view class="seminar-container">
+        <view class="seminar-intro">
+            <text>在德特威勒，我们深知为注射剂药品选择正确包装的至关重要性。我们在制药行业的专业知识使得我们能够识别出注射剂药品包装所面临的关键挑战，包括：</text>
+        </view>
+        <ul class="seminar-list">
+            <li class="ul-list-item">
+                <text class="first-letter">P</text>articulate 微粒
+            </li>
+            <li class="ul-list-item">
+                <text class="first-letter">E</text>xtractables & Leachables 可提取物和浸出物
+            </li>
+            <li class="ul-list-item">
+                <text class="first-letter">R</text>egulatory Compliance 法规合规性
+            </li>
+            <li class="ul-list-item">
+                <text class="first-letter">F</text>unctionality 功能性
+            </li>
+            <li class="ul-list-item">
+                <text class="first-letter">E</text>ngineering 工程能力
+            </li>
+            <li class="ul-list-item">
+                <text class="first-letter">C</text>ontainer Closure Integrity 容器密封完整性
+            </li>
+            <li class="ul-list-item">
+                <text class="first-letter">T</text>otal Quality 综合质量
+            </li>
+        </ul>
+        <view class="paragraph">
+            <text>因此，2024年全年我们将举办P.E.R.F.E.C.T.全球网络研讨会系列，用7场网络研讨会详解上述每一个关键因素。我们的行业专家将为您提供有价值的见解，创新解决方案，以及制药包装领域的最新趋势和法规信息。</text>
+        </view>
+        <view class="paragraph">
+            <text>我们将持续更新该系列研讨会。新视频上架时，您将收到我们的通知。感谢您的关注！</text>
+        </view>
+    </view>
+
+    <view class="title-container">
+        <view class="title">播放列表</view>
+        <view class="title-bar"></view>
+    </view>
+
+    <view class="lecture-container">
+        <view
+            bind:tap="onTapItem"
+            class="lecture-list-item"
+            data-item="{{item}}"
+            wx:for="{{lectureList}}"
+            wx:key="index"
+        >
+            <view class="lecture-list-item-left">
+                <image-wrapper
+                    class="paragraph-image"
+                    height="140"
+                    mode="aspectFit"
+                    src="{{item.image.filePath}}"
+                    width="140"
+                ></image-wrapper>
+            </view>
+            <view class="lecture-list-item-right">
+                <view class="lecture-name">{{item.lectureName}}</view>
+                <view class="lecture-desc">
+                    <text>{{item.lectureDesc}}</text>
+                </view>
+                <view class="display-button {{item.isReady ? '' : 'display-button-disabled'}}">
+                    <text wx:if="{{item.isReady}}">播放</text>
+                    <text wx:if="{{!item.isReady}}">待上线</text>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

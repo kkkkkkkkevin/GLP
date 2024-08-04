@@ -1,0 +1,72 @@
+<form
+    bind:submit="onFormSubmit"
+    class="contact-form"
+>
+    <dw-input
+        error-message="{{item.errorMessage}}"
+        id="dw-input-comp-{{index}}"
+        is-required="{{item.isRequired}}"
+        label="{{item.label}}"
+        name="{{item.name}}"
+        placeholder="{{item.placeholder}}"
+        pre-paragraph="{{item.preParagraph || ''}}"
+        type="{{item.type}}"
+        validator="{{item.validator}}"
+        wx:for="{{itemList}}"
+        wx:key="index"
+    ></dw-input>
+
+    <view class="region-container">
+        <view class="region-label">省市</view>
+        <picker
+            bindcancel="onRegionCancel"
+            bindchange="onRegionChange"
+            bindcolumnchange="onRegionColumnChange"
+            class="region-picker"
+            mode="multiSelector"
+            range="{{regionArray}}"
+            range-key="name"
+            value="{{regionIndex}}"
+        >
+            <view class="picker-text">{{regionText}}</view>
+        </picker>
+    </view>
+
+    <view class="note-container">
+        <view class="note-label">留言</view>
+        <textarea
+            bindinput="onNoteInput"
+            class="dw-textarea"
+            name="note"
+            value="{{note}}"
+        />
+    </view>
+
+    <view
+        bind:tap="onTapCheckbox"
+        class="privacy-statement-container"
+    >
+        <checkbox checked="{{bAcceptPrivacy}}" />
+        <text>我已阅读并同意德特威勒的</text>
+        <text
+            catch:tap="onTapStatement"
+            class="privacy-statement"
+        >隐私政策</text>
+    </view>
+
+    <view
+        class="form-warning"
+        wx:if="{{error_form}}"
+    >
+        <text>{{error_form_text}}</text>
+    </view>
+
+    <button
+        class="submit-button"
+        disabled="{{!bAcceptPrivacy}}"
+        form-type="submit"
+        size="mini"
+    >
+        <text>提交</text>
+    </button>
+</form>

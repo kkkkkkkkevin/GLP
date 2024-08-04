@@ -1,0 +1,14 @@
+<view
+    class="text-class"
+    wx:if="{{bUseSuperscript}}"
+>
+    <text>{{content.before}}</text>
+    <text class="superscript">{{content.superscript}}</text>
+    <text>{{content.after}}</text>
+</view>
+<view
+    class="text-class"
+    wx:else
+>
+    <text>{{text}}</text>
+</view>

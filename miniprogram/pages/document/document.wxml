@@ -1,0 +1,49 @@
+<view class="document-container">
+    <datwyler-logo parent-container-class="parent-logo-container"></datwyler-logo>
+    <view
+        class="group-container"
+        wx:for="{{docGroupList}}"
+        wx:for-index="gIndex"
+        wx:for-item="group"
+        wx:key="gIndex"
+    >
+        <view class="group-title-container">
+            <view class="group-title">{{group.docGroupName}}</view>
+            <view class="group-title-bar"></view>
+        </view>
+
+        <view class="group-content">
+            <view
+                bind:tap="onTapDoc"
+                class="doc-item"
+                data-doc="{{doc}}"
+                wx:for="{{group.docList}}"
+                wx:for-index="dIndex"
+                wx:for-item="doc"
+                wx:key="dIndex"
+            >
+                <image
+                    class="doc-image"
+                    mode="aspectFill"
+                    src="{{doc.thumbnail.filePath}}"
+                />
+                <view class="doc-title-container">
+                    <block
+                        wx:for="{{doc.nameList}}"
+                        wx:for-index="tIndex"
+                        wx:for-item="title"
+                        wx:key="tIndex"
+                    >
+                        <superscript-text
+                            bUseSuperscript="{{title.bUseSuperscript}}"
+                            content="{{title.content}}"
+                            text="{{title.text}}"
+                            text-class="doc-title"
+                        ></superscript-text>
+                    </block>
+                </view>
+                <view class="doc-button">下载</view>
+            </view>
+        </view>
+    </view>
+</view>

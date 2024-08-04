@@ -1,0 +1,43 @@
+{
+  "setting": {
+    "compileHotReLoad": true
+  },
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "Standard",
+          "pathName": "pages/manufacture-standard/manufacture-standard",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "Documents",
+          "pathName": "pages/document/document",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "Contact",
+          "pathName": "pages/contact/contact",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "Campaign",
+          "pathName": "pages/campaign/campaign-list/campaign-list",
+          "query": "",
+          "scene": null
+        },
+        {
+          "name": "Privacy",
+          "pathName": "pages/privacy-statement/privacy-statement",
+          "query": "",
+          "scene": null
+        }
+      ]
+    }
+  },
+  "projectname": "datwyler-mini",
+  "description": "项目私有配置文件。此文件中的内容将覆盖 project.config.json 中的相同字段。项目的改动优先同步到此文件中。详见文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/projectconfig.html"
+}

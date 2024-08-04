@@ -1,0 +1,37 @@
+<view
+    class="dw-input-container"
+    style="{{containerStyle}}"
+>
+    <view
+        class="input-pre-paragraph"
+        wx:if="{{preParagraph !== ''}}"
+    >
+        <text>{{preParagraph}}</text>
+    </view>
+    <view
+        class="input-content"
+        style="{{contentStyle}}"
+    >
+        <view
+            class="input-label {{isShowRequiredMark && isRequired ? 'input-label-required' : ''}}"
+            style="{{labelStyle}}"
+            wx:if="{{label !== ''}}"
+        >{{label}}</view>
+        <input
+            always-embed="{{true}}"
+            bindblur="onBlurInput"
+            class="dw-input"
+            name="{{name}}"
+            placeholder="{{placeholder}}"
+            placeholder-class="input-placeholder"
+            style="{{inputStyle}}"
+            type="{{type}}"
+            value="{{value}}"
+        />
+        <view
+            class="input-warning"
+            hidden="{{!bShowError}}"
+            style="{{warningStyle}}"
+        >{{errorMessage}}</view>
+    </view>
+</view>

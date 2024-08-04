@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "datwyler-logo": "/components/datwyler-logo/datwyler-logo",
+    "superscript-text": "/components/superscript-text/superscript-text"
+  }
+}

@@ -1,0 +1,12 @@
+<view class="image-container">
+    <image
+        bind:tap="onTapImage"
+        class="image"
+        mode="{{mode}}"
+        src="{{src}}"
+        style="width: {{width}}rpx; height: {{height}}rpx;"
+    />
+    <view class="image-note">
+        <slot></slot>
+    </view>
+</view>

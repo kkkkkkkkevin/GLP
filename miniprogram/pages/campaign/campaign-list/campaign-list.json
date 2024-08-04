@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "datwyler-logo": "/components/datwyler-logo/datwyler-logo",
+    "image-wrapper": "/components/image-wrapper/image-wrapper"
+  }
+}

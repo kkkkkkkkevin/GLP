@@ -1,0 +1,8 @@
+.logo-container {
+    text-align: right;
+}
+
+.logo-image {
+    width: 220rpx;
+    height: 42rpx;
+}

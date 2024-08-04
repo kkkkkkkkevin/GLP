@@ -1,0 +1,7 @@
+<view class="logo-container parent-container-class">
+    <image
+        class="logo-image"
+        mode="aspectFill"
+        src="{{logoImage}}"
+    />
+</view>

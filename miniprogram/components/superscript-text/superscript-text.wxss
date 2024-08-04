@@ -1,0 +1,4 @@
+.superscript {
+    font-size: 16rpx;
+    vertical-align: text-top;
+}

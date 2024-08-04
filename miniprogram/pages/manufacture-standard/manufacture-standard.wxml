@@ -1,0 +1,165 @@
+<view class="standard-container">
+    <datwyler-logo parent-container-class="parent-logo-container"></datwyler-logo>
+    <view class="sub-header">客户所需，即德特威勒所在</view>
+    <view class="header">我们的全球生产布局</view>
+    <view class="bar"></view>
+    <view class="earth-note">
+        <image
+            class="earth-scroll-image"
+            mode="aspectFill"
+            src="{{earthScrollImage}}"
+        />
+        <text>滑动地图浏览</text>
+    </view>
+    <scroll-view
+        class="earth-container"
+        scroll-left="{{earthScrollLeft}}"
+        scroll-x="{{true}}"
+    >
+        <image
+            class="earth-image"
+            mode="aspectFill"
+            src="{{earthImage}}"
+        />
+    </scroll-view>
+    <image
+        class="earth-legend-image"
+        mode="aspectFill"
+        src="{{earthLegendImage}}"
+    />
+    <image
+        class="arrow-down-image"
+        mode="aspectFill"
+        src="{{arrowDownImage}}"
+    />
+    <view class="first-line-container">
+        <image
+            class="first-line-image"
+            mode="aspectFill"
+            src="{{firstLineImage1}}"
+        />
+        <view class="first-line-title-container">
+            <view class="first-line-title">
+                <text>FirstLine</text>
+                <text style="vertical-align: text-top;">®</text>
+            </view>
+            <view class="bar"></view>
+        </view>
+        <view class="first-line-content">
+            <view class="title">德特威勒的FirstLine®弹性体组件代表着业界最高水平的创新、品质和安全性。</view>
+            <view class="paragraph">作为德特威勒最先进的制造标准，FirstLine®是专门为高端制药和生物技术市场设计的药用橡胶部件生产线。</view>
+            <view
+                class="paragraph"
+            >该生产线采用的全集成洁净室环境符合业内最高标准。一线制造理念基于超现代洁净室技术、自动化生产单元、全自动化视觉检测和独特的验证清洗工艺。</view>
+            <view class="paragraph">所有符合 FirstLine®制造标准的生产设备都是在零缺陷原则下专门设计和进行操作的。</view>
+        </view>
+        <view class="desc-container">
+            <image
+                class="desc-image"
+                mode="aspectFill"
+                src="{{firstLineImage2}}"
+            />
+            <text>FirstLine®制造标准专为高端制药和 生物技术市场而设计</text>
+        </view>
+    </view>
+
+    <view class="philosophy-container">
+        <view class="gallery-container">
+            <block
+                wx:for="{{galleryList}}"
+                wx:key="index"
+            >
+                <image
+                    class="gallery-image"
+                    mode="aspectFill"
+                    src="{{item}}"
+                    style="left: {{205 * (index - galleryCurrIndex)}}px;"
+                />
+            </block>
+        </view>
+        <view class="philosophy-section-container">
+            <view
+                class="philosophy-section"
+                style="left: {{346 * (cIndex - galleryCurrIndex)}}px;"
+                wx:for="{{galleryContentList}}"
+                wx:for-index="cIndex"
+                wx:key="index"
+            >
+                <view class="philosophy-sector-title">
+                    <image
+                        class="number-image"
+                        mode="aspectFill"
+                        src="{{item.numberImage}}"
+                    />
+                    <view class="section-title">{{item.title}}</view>
+                </view>
+                <view class="philosophy-sector-content">
+                    <view
+                        class="paragraph philosophy-content"
+                        wx:for="{{item.descList}}"
+                        wx:for-index="dIndex"
+                        wx:for-item="desc"
+                        wx:key="dIndex"
+                    >
+                        <text>{{desc}}</text>
+                    </view>
+                </view>
+            </view>
+            <image
+                bind:tap="onTapGalleryArrow"
+                class="arrow-right-image"
+                mode="aspectFill"
+                src="{{arrowRightImage}}"
+            />
+        </view>
+    </view>
+
+    <view class="product-container">
+        <view class="product-top-image-container">
+            <image
+                class="product-top-image"
+                mode="aspectFill"
+                src="{{productImage1}}"
+            />
+        </view>
+        <view class="product-content-container">
+            <view class="title product-title-container">
+                <view>独家 FirstLine®产品</view>
+                <view>具有专利的氟聚合物涂膜弹性体</view>
+            </view>
+            <view class="paragraph">德特威勒最精密的弹性体部件涂有德特威勒专利的氟聚合物喷涂膜，仅在符合 FirstLine®标准的工厂中制造。</view>
+            <view
+                class="paragraph"
+            >这些部件被用于药品容器和预灌封注射器，特别是生物制药和生物相似药的容器中。氟聚合物涂膜全覆盖可有效防止任何与药物的相互作用，其屏障性能可防止密封组件成为硅油基亚可见微粒的来源。</view>
+            <view
+                class="paragraph"
+            >涂膜活塞和胶塞采用专利的柔性氟聚合物喷涂技术制造。该技术旨在形成惰性屏障，以及为非硅化处理的预灌封注射器活塞提供低摩擦系数，是目前市面上性能最高端的氟聚合物涂膜技术。</view>
+        </view>
+        <image
+            class="product-bottom-image"
+            mode="aspectFill"
+            src="{{productImage2}}"
+        />
+    </view>
+
+    <view class="global-container">
+        <image
+            class="global-side-image"
+            mode="aspectFill"
+            src="{{sideImage}}"
+        />
+        <view class="global-content-container">
+            <view class="title">全球生产布局</view>
+            <view class="paragraph">德特威勒的全球生产布局覆盖各个地区，在全球范围内保证相同的质量标准。</view>
+            <view class="paragraph">我们可以满足客户对灵活供应链和风险应对计划的需求，以确保客户业务的连续性。</view>
+            <view
+                class="paragraph"
+            >我们在比利时、美国和印度均战略性地设有符合 FirstLine® 标准的工厂，可满足欧洲、美国和亚太市场的需求。德特威勒持续不断的在提高其生产质量水平和产能产出方面加大投入。</view>
+        </view>
+        <image
+            class="global-bottom-image"
+            mode="aspectFill"
+            src="{{standardImage}}"
+        />
+    </view>
+</view>

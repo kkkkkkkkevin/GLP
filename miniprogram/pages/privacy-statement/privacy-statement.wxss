@@ -1,0 +1,30 @@
+.privacy-statement-container {
+    position: relative;
+    padding: 30rpx 30rpx 60rpx;
+}
+
+.title {
+    font-size: 60rpx;
+    font-weight: 700;
+    color: #0091AE;
+}
+
+.subtitle {
+    margin-top: 60rpx;
+    font-size: 36rpx;
+    font-weight: 700;
+    color: #0091AE;
+}
+
+.paragraph {
+    margin-top: 30rpx;
+    line-height: 42rpx;
+}
+
+.ul-list-item::before {
+    left: 10rpx;
+}
+
+.red-text {
+    color: red;
+}

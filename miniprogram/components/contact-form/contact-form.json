@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "dw-input": "/components/dw-input/dw-input"
+  }
+}

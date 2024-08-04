@@ -1,0 +1,276 @@
+.standard-container {
+    position: relative;
+    padding-top: 40rpx;
+    overflow-x: hidden;
+}
+
+.parent-logo-container {
+    padding-right: 44rpx;
+    margin-bottom: 50rpx;
+}
+
+.sub-header {
+    margin-bottom: 10rpx;
+    font-size: 24rpx;
+    line-height: 26rpx;
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 14rpx;
+    font-size: 36rpx;
+    font-weight: 700;
+    line-height: 52rpx;
+    text-align: center;
+}
+
+.bar {
+    width: 92rpx;
+    height: 12rpx;
+    min-height: 12rpx;
+    margin: 0 auto;
+    background-color: #E71A10;
+}
+
+.earth-note {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60rpx;
+    font-size: 18rpx;
+    line-height: 30rpx;
+    color: #AAAAAA;
+}
+
+.earth-scroll-image {
+    width: 103rpx;
+    height: 19rpx;
+    margin-bottom: 5rpx;
+}
+
+.earth-container {
+    position: relative;
+    width: 100%;
+    height: 643rpx;
+    margin-top: 30rpx;
+    overflow-x: scroll;
+}
+
+.earth-image {
+    display: block;
+    position: relative;
+    top: 0;
+    width: 1750rpx;
+    height: 643rpx;
+}
+
+.earth-legend-image {
+    display: block;
+    width: 504rpx;
+    height: 68rpx;
+    margin: 50rpx auto 0;
+}
+
+.arrow-down-image {
+    display: block;
+    width: 90rpx;
+    height: 90rpx;
+    margin: 60rpx auto 0;
+}
+
+.first-line-container {
+    position: relative;
+    padding-top: 420rpx;
+    margin-bottom: 140rpx;
+}
+
+.first-line-image {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 919rpx;
+    height: 1298rpx;
+}
+
+.first-line-title-container {
+    position: relative;
+    text-align: center;
+}
+
+.first-line-title {
+    margin-bottom: 10rpx;
+    font-size: 36rpx;
+    font-weight: 700;
+    line-height: 48rpx;
+}
+
+.first-line-content {
+    position: relative;
+    margin: 640rpx 32rpx 98rpx 56rpx;
+}
+
+.title {
+    margin-bottom: 42rpx;
+    font-size: 28rpx;
+    font-weight: 700;
+    line-height: 42rpx;
+    color: #0091AE;
+}
+
+.paragraph {
+    margin-bottom: 42rpx;
+    font-size: 28rpx;
+    line-height: 42rpx;
+    color: #707070;
+}
+
+.desc-container {
+    display: flex;
+    align-items: flex-end;
+    font-size: 22rpx;
+    font-weight: 700;
+    line-height: 32rpx;
+}
+
+.desc-image {
+    width: 512rpx;
+    min-width: 512rpx;
+    height: 578rpx;
+    margin-right: 14rpx;
+}
+
+.philosophy-container {
+    margin-left: 58rpx;
+    overflow-x: hidden;
+}
+
+.gallery-container {
+    position: relative;
+    height: 330rpx;
+    margin-bottom: 28rpx;
+}
+
+.gallery-image {
+    position: absolute;
+    top: 9;
+    width: 330rpx;
+    height: 330rpx;
+    margin-right: 80rpx;
+    transition: left 1s;
+}
+
+.philosophy-section-container {
+    position: relative;
+    min-height: 654rpx;
+}
+
+.philosophy-section {
+    position: absolute;
+    top: 0;
+    width: 692rpx;
+    transition: left 1s;
+}
+
+.philosophy-sector-title {
+    display: flex;
+    margin-bottom: 4rpx;
+}
+
+.philosophy-sector-title .number-image {
+    width: 48rpx;
+    height: 84rpx;
+    margin-right: 16rpx;
+}
+
+.philosophy-sector-title .section-title {
+    margin-top: 20rpx;
+    font-size: 32rpx;
+    font-weight: 700;
+    line-height: 40rpx;
+}
+
+.philosophy-sector-content {
+    position: relative;
+    margin-left: 96rpx;
+}
+
+.philosophy-content {
+    position: relative;
+    max-width: 446rpx;
+    margin-bottom: 18rpx;
+}
+
+.philosophy-content::before {
+    content: "";
+    position: absolute;
+    top: 14rpx;
+    left: -30rpx;
+    width: 12rpx;
+    height: 12rpx;
+    border-radius: 100%;
+    background-color: #707070;
+}
+
+.arrow-right-image {
+    position: absolute;
+    top: 84rpx;
+    right: 22rpx;
+    width: 90rpx;
+    height: 90rpx;
+}
+
+.product-container {
+    position: relative;
+}
+
+.product-top-image-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 64rpx;
+}
+
+.product-top-image {
+    width: 507rpx;
+    height: 566rpx;
+}
+
+.product-content-container {
+    margin: 0 38rpx 102rpx 56rpx;
+}
+
+.product-title-container {
+    margin-bottom: 48rpx;
+    text-align: right;
+}
+
+.product-bottom-image {
+    display: block;
+    width: 100%;
+    height: 566rpx;
+}
+
+.global-container {
+    position: relative;
+    padding-top: 114rpx;
+}
+
+.global-side-image {
+    position: absolute;
+    left: 0;
+    top: -16rpx;
+    width: 214rpx;
+    height: 919rpx;
+}
+
+.global-content-container {
+    margin: 0 54rpx 164rpx 264rpx;
+}
+
+.global-bottom-image {
+    display: block;
+    position: relative;
+    width: 638rpx;
+    height: 1048rpx;
+    margin: 0 auto 186rpx;
+}

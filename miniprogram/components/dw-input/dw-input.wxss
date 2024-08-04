@@ -1,0 +1,44 @@
+.dw-input-container {
+    position: relative;
+}
+
+.input-content {
+    position: relative;
+    display: flex;
+    height: 68rpx;
+    margin-bottom: 20rpx;
+    font-size: 32rpx;
+    border: 2rpx solid #D7D7D7;
+}
+
+.input-label {
+    position: relative;
+    min-width: 150rpx;
+    line-height: 68rpx;
+    text-align: center;
+    border-right: 2rpx solid #EFEFEF;
+    color: #4A4A4A;
+}
+
+.input-label-required::after {
+    content: "*";
+    margin-left: 4rpx;
+    color: red;
+}
+
+.dw-input {
+    flex: 1;
+    padding-left: 10rpx;
+    height: 68rpx;
+    line-height: 68rpx;
+}
+
+.input-warning {
+    position: absolute;
+    top: 14rpx;
+    right: 20rpx;
+    font-size: 24rpx;
+    font-weight: 300;
+    line-height: 40rpx;
+    color: red;
+}

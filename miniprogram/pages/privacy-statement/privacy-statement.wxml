@@ -1,0 +1,772 @@
+<view class="privacy-statement-container">
+    <view class="title">Privacy Policy & Data Protection</view>
+    <view class="subtitle">PRIVACY POLICY</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >This policy describes the management of our website as regard to processing activities concerning your personal data when visiting us at the following domain: datwyler.com (the “Website”) and subdomains mobility.datwyler.com and healthcare.datwyler.com</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Specifically, it regards the content of our Website only and it does not concern any other web site that might be visited by users by clicking on external links which may be present on the Website.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Certain services or information offered on the portal may be subject to a different privacy policy. In such instances, a separate privacy policy will be posted.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >"You" in this Privacy Statement means you as an individual. "We" or "us" in this Privacy Statement means, in relation to your personal data, the Data Controller.</text>
+    </view>
+
+    <view class="subtitle">1. What information is collected?</view>
+    <view class="paragraph">
+        <text user-select="true">"Personal data" means information about you.</text>
+    </view>
+    <view class="paragraph">
+        <text user-select="true">When you visit this Website we may collect personal data either:</text>
+    </view>
+    <ol class="ol-list">
+        <li class="ol-list-item">
+            <text
+                user-select="true"
+            >directly where you decide to provide data; for example when you may decide to register to our Corporate Media Releases, in doing so you will be asked to provide your email address; or</text>
+        </li>
+        <li class="ol-list-item">
+            <text
+                user-select="true"
+            >indirectly, such as using cookies (as described below) or to track your use of certain pages of the Website (e.g. your internet protocol address) and other technical means to monitor your use of the Website.</text>
+        </li>
+    </ol>
+
+    <view class="subtitle">2. How will personal data be used?</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >We may process and use personal data collected via this Website for the following purposes:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text user-select="true">to administer the Website; and</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >to provide information to you at your request - for example to receive press release about the company.</text>
+        </li>
+    </ul>
+
+    <view class="subtitle">3. How can I access, or change my personal data?</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >You are entitled to request access to, correct all your personal data collected by us, to object to the processing and to lodge a complaint.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >For any further information about the processing activities carried out by the Data Controller, and/or the exercise of your rights, you may contact the Data Controller at the e-mail address</text>
+        <text class="red-text">info@datwyler.com.</text>
+    </view>
+
+    <view
+        class="subtitle"
+    >4. Are personal data transferred to another country and disclosed to other entities?</view>
+    <view class="paragraph">
+        <text user-select="true">The server where the Website is hosted is in Switzerland.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Your Data may be transferred to third party companies that provide the Data Controller with Website maintenance and development services and, in general, with IT services, specifically appointed as data processors, as well as, where such communication is possible or required by law, communicated to other companies or Public Authorities located in Switzerland or in the European Economic Area, which will process them for their own purposes as autonomous data controllers.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Your Data may also be transferred to third party companies located outside Switzerland or the European Economic Area, which offer outsourcing technological services to the Data Controller; should such a transfer be necessary, we will ensure that the recipients of your Data have adopted appropriate security measures to guarantee their protection in accordance with the applicable data protection law.</text>
+    </view>
+
+    <view class="subtitle">5. How long are personal data retained?</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >We process your Data for the time strictly necessary to achieve the purposes indicated above. The retention periods of the Data indirectly collected by the Data Controller through cookies are listed in the relevant Cookie Policy under paragraph 8.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >If you have directly provided us with Your Data through the Website by registering to our Corporate Media Release (or similar informative alerts regarding our organization), your Data will be processed in order to provide you with the information service you have requested until you ask the Data Controller to unsubscribe to such information service.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >We reserve the right to retain log data for longer periods of time in order to deal with any crimes committed against the Website (e.g. hacking).</text>
+    </view>
+
+    <view class="subtitle">6. Who is the data controller?</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Dätwyler Holding Inc. with registered office in Gotthardstrasse 31, CH-6460 Altdorf, Switzerland, is the Data Controller of your personal data (“Data Controller”).</text>
+    </view>
+
+    <view class="subtitle">7. Data Subjects rights</view>
+    <view class="paragraph">
+        <text user-select="true">You, as a data subject, have the right to:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text user-select="true">access the Data and request a copy thereof;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >request the rectification or updating of the Data, where inexact or incomplete;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >request, under certain circumstances, the erasure of the Data or the limitation of the processing of the Data;</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">request the portability of the Data;</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">object to the processing of the Data (where applicable);</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >revoke the consent, where the processing of the Data is based on consent as legal ground.</text>
+        </li>
+    </ul>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Finally, you may at any time lodge a complaint before the Data Protection Supervisory Authority.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >In order to obtain further information on your rights, you may contact the Data Controller</text>
+        <text
+            style="text-decoration: underline;"
+            user-select="true"
+        >https://datwyler.com/privacy-policy</text>
+    </view>
+
+    <view class="subtitle">DATA PROTECTION</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Information notice for customers/clients and prospect clients/data subjects contracting Datwyler.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Pursuant to, as applicable, Article 13, Regulation (EU) 2016/679 (the “Regulation” or “GDPR”), or Article 19, Swiss Federal Act on Data Protection (“FADP”).</text>
+    </view>
+
+    <view class="subtitle">1. Preliminary remarks</view>
+    <view class="paragraph">
+        <text user-select="true">Information here below is dedicated to:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >customers and clients having a contractual relationship in place with the Data Controller, where marked with [clients only]</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >prospect clients and other data subjects contacting Datwyler, where marked with [prospects only]</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >to both categories of data subjects above, where marked with [all].</text>
+        </li>
+    </ul>
+
+    <view class="subtitle">2. Data Controller</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[clients only] Data controller of your personal data is the legal entity member to the Datwyler Group having a contractual relationship with you (“Data Controller”). You might find details and contact info about Data Controller at this page or following</text>
+        <text
+            style="text-decoration: underline;"
+            user-select="true"
+        >https://datwyler.com/privacy-policy</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >You may contact the Data Controller via email or via express courier at the address available at</text>
+        <text
+            style="text-decoration: underline;"
+            user-select="true"
+        >https://datwyler.com/privacy-policy</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[prospects only] Data controller of your personal data is Datwyler Schweiz Inc. (“Data Controller”). You may contact the Data Controller via email or via express courier at the address here below:</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="red-text"
+            user-select="true"
+        >Daetwyler Switzerland Inc.</text>
+    </view>
+    <view class="paragraph">
+        <view>
+            <text user-select="true">Militärstrasse 7</text>
+        </view>
+        <view>
+            <text user-select="true">6467 Schattdorf</text>
+        </view>
+        <view>
+            <text user-select="true">Switzerland</text>
+        </view>
+    </view>
+    <view class="paragraph">
+        <text user-select="true">+41 41 875 11 23</text>
+    </view>
+
+    <view
+        class="subtitle"
+    >3. Personal Data definition and information regarding the processing activities</view>
+    <view class="paragraph">
+        <text user-select="true">[all] Under the GDPR, personal data is defined as:</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Any information relating to an identified or identifiable natural person; an identifiable natural person is one who can be identified, directly or indirectly, in particular by reference to an identifier such as a name, an identification number, location data, an online identifier or to one or more factors specific to the physical, physiological, genetic, mental, economic, cultural or social identity of that natural person.</text>
+    </view>
+    <view class="paragraph">
+        <text user-select="true">(«Data»)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[clients only] In the context of the contractual relationship with you, the Data Controller processes the following Data it collects in order to provide you with goods or services you ordered/purchased, and customer care related activities:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text user-select="true">(i) title, first name, surname (or company name);</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">(ii) tax code and/or VAT number</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">(iii) address and email address;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >(iv) phone and/or other contact number (e.g., phone, mobile and/or fax number);</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >(v) credit card and/or bank account details or information as to the methods you used to pay;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >(vi) industry, and (where applicable) job title and other information relating to the company you work for;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >(vii) any other Data might be required or you might voluntarily provide the Data Controller with in the context of an order or a purchase you might have done, the activities ancillary to those necessary to provide you with the product or the service you bought or ordered, customer care operations, or the actions the Data Controller might take in order to check your creditworthiness and/or to prevent fraud.</text>
+        </li>
+    </ul>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The provision of Data listed here is voluntary; however, should you:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >refuse to provide data listed under points from (i) to (v) above, it would not be possible for the Data Controller to follow up an order you might have submitted and/or to deliver the products or services you are interested into or you purchased/ordered;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >decide not to provide Data listed under point (iv) above, it would not be possible for the Data Controller to contact you by phone (and/or fax) in case you might need assistance in the context of an order or a purchase, to provide you with costumer care support, or, generally speaking, to provide you with services and/or notification which might be of your interest;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >do not provide Data listed under point (vii), depending on the missing information, it might not be possible for the Data Controller to either enter into the contractual relationship with you or provide you with the goods or services you might have asked for or need.</text>
+        </li>
+    </ul>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[prospect only] In order to follow up your request, the Data Controller processes the following Data:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text user-select="true">(a) first name, surname;</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">(b) company name;</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">(c) email address;</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">(d) job title;</text>
+        </li>
+        <li class="ul-list-item">
+            <text user-select="true">(e) phone number;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >(f) any other Data might be requested, or you might voluntarily provide the Data Controller with.</text>
+        </li>
+    </ul>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The provision of Data listed here is voluntary; however, should you:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >refuse to provide data listed under letters from (a) to (d) above, it would not be possible for the Data Controller to follow up your request(s);</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >decide not to provide Data listed under letter (e) above, it would not be possible for the Data Controller to contact you by phone; even though you do not provide your phone number, your request(s) will be in any case managed by the Data Controller;</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >do not provide Data listed under point (f), depending on the missing information, it might not be possible for the Data Controller to properly satisfy your request(s).</text>
+        </li>
+    </ul>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] In any event, the Data Controller is committed to ensuring that the information collected and processed is appropriate for the purposes as set forth hereby, and that this does not involve an invasion of your privacy.</text>
+    </view>
+
+    <view class="subtitle">4. Purpose for the processing and relevant legal basis</view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >(a)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[clients only] Following up orders, performance pre-contractual ordinary checks, and management of the contractual relationship</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller will process your Data listed under paragraph 2 above to follow up your orders, carry out pre-contractual ordinary checks, satisfy requests you might have made and manage the contractual relationship with you. In particular, your Data might be processed in the context of the activities necessary or related to client engagement and administration, performance of checks prior to the entering into the contract with you aimed at assessing your credit standing/creditworthiness and at preventing frauds, order management, delivery of products/services you might have ordered, invoice issuing, payment collections, after sales and technical assistance or costumer care activities in general, etc.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The legal basis of the processing of your Data is the performance of a contract of which you are a party to or the satisfaction of your request(s) prior to the entering into the contract.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[prospects only] Following up your request</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller will process your Data listed under paragraph 2 above to follow up your request(s).</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The legal basis of the processing of your Data is the performance of certain steps at your request.</text>
+    </view>
+
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >(b)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[all] Compliance with a legal obligation</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller will process your Data, should it be necessary, to fulfill legal obligations (including those provided for under anti-money laundering law) related to the management of the contractual relationship with you, as well as, generally speaking, to the activities necessary to satisfy your request(s).</text>
+    </view>
+    <view class="paragraph">
+        <text user-select="true">The provision of your Data for said purpose is mandatory.</text>
+    </view>
+
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >(c)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[clients only] Sending of customer satisfaction communications and/or invitation to surveys</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller might process your Data to send you communications aimed at (i) understanding your satisfaction/opinion as to a particular order/purchase, the specific products/services you might have ordered or purchased, the operations and product offering of the Data Controller, and, generally speaking, as to whether you like your experience as a client, and/or (ii) inviting you to take part to surveys developed/performed by the Data Controller, any other undertaking member to the Group of companies the Data Controller is a member to, or its/their third party partners. This would help the Data Controller in improving the quality of the services it offers.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >In doing so, your Data might be processed on the basis of the legitimate interest of the Data Controller, by respecting the principles set forth by the GDPR.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >On this regard, please be informed that you have the right to object to the sending of such communications, at any time and free of charge, by following the link to unsubscribe available in the footer of each customer satisfaction communication or invitation to surveys you might receive; in case you exercise said right, it would not be possible for the Data Controller to send you further customer satisfaction communications or invitation to surveys in future.</text>
+    </view>
+
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >(d)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[prospects only] Sending of newsletters and marketing communications</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Provided that your consent is given, the Data Controller might process your Data to send you newsletters and other marketing communications relevant to services and products of the Data Controller, the Group it is a party to, and its commercial partners.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller may process your Data only if your specific consent is given, being it the legal ground for the processing of your Data.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >On this regard, please be informed that, at any time and free of charge, you have the right to withdraw your consent and let the Data Controller know that you do not want to receive further commercial/marketing communications, by following the link available in the footer of each newsletter and/or communication you might receive; in case you exercise said right, it would not be possible for the Data Controller to send you further newsletters and/or marketing communications in future.</text>
+    </view>
+
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >(e)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[all] Statistical analysis (i.e., creation of business report at company/Group level)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller might carry out statistical analysis on purchases, orders and other activities carried out by the Data Controller.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >In doing so, information is usually stored anonymously and processed as an aggregate. Therefore, said activities should not involve any processing of your Data, intended as information referred, directly or indirectly, to you further than the activities necessary to make data anonymous.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >On the other hand, should your Data be processed, security measures to protect your Data (such as, by way of example, pseudonymization) shall be implemented; the relevant processing might be carried out by the Data Controller on the basis of its legitimate interest.</text>
+    </view>
+
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >(f)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >[all] Performing corporate operations and restructuring, and activities connected thereto</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller might process Data in the context of activities relevant, preliminary, preparatory, necessary, functional, or, in any case, connected to the performance of corporate transactions, including company/Group reorganizations and/or corporate restructuring.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >If that be the case, the relevant processing shall be based as legal ground on the legitimate interest of the Data Controller to perform and manage its business operations as an expression of its freedom to economic initiative.</text>
+    </view>
+
+    <view class="subtitle">5. Disclosure of your data to third parties</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] The Data Controller may disclose your Data to third parties which provide the Data Controller with services necessary and/or functional to satisfy your request(s), and/or related to the management of activities relevant to the purposes set forth above.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >In particular, your Data may be disclosed to organizations - either members of the Group of undertakings the Data Controller is a party or not - that support the Data Controller in:</text>
+    </view>
+    <ul class="ul-list">
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >[clients only] managing the contractual relationship with you, carrying out pre-contractual checks as to your creditworthiness and/or preventing fraud, delivering the products/services you purchased, issuing the relevant invoices, sending customer satisfaction communications and/or invitation to surveys.</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >[prospects only] managing and follow up to your request, providing you with newsletter and/or commercial communications,</text>
+        </li>
+        <li class="ul-list-item">
+            <text
+                user-select="true"
+            >[all] or which provide the Data Controller with services ancillary to said activities, including providers of IT services, and/or external consultants in general.</text>
+        </li>
+    </ul>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] Said third parties shall process your Data as data processors. The Data Controller keeps the list of data processors up to date; you might ask for having access to said list by contacting the Data Controller at e-mail set forth above.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller may also disclose your Data to third parties to which said disclosure is provided for as a legal obligation, to public authorities, to other legal entities members of the Group it is a party to (and, in particular, to those group companies which will deal with the delivery of services and/or products you ordered/purchased), to providers of commercial information, analytics, and insights for businesses, to banking institutions that the Data Controller uses to make payments and/or other financial institutions, to international courier delivery services companies, to insurance companies, as well as, if the case be, to potential third parties involved in corporate operations and/or Group or company restructuring or reorganization activities. As a rule, those entities will process Data as independent data controller.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Your Data might also be transmitted within the Group of undertakings the Data Controller is a member to for internal administrative purposes, provided that general principles for the transfers of Data to legal entities located in a third country, as set forth below, shall remain unaffected.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The Data Controller has no intention to make your Data available to the public.</text>
+    </view>
+
+    <view class="subtitle">6. Transfer of data to third countries</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] On top of this, for the purposes as set forth above, your Data might be transferred to other legal entities part of the Group of undertakings to which the Data Controller is a member (e.g., to those companies within the group which provide IT assistance and/or to those that offer services necessary or relevant to the delivery of the products/services you might have purchased), or to third party companies established in countries outside, as applicable, Switzerland and/or the European Economic Area, which offer services relevant to the processing carried out by the Data Controller.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >The mentioned transfer, whether the case be, shall take place only if the requirements provided for, as applicable, by the Regulation or by FADP are fulfilled. In particular, on a case-by-case basis, the transfer might take place upon an adequacy decision issued by, as applicable, the European Commission or by the Swiss Federal Council, by the adoption of standard contractual clauses and/or upon any other appropriate safeguard provided for, as applicable, by the Regulation or by FADP being implemented.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >You might ask for information as to the countries to which your Data has been transferred, by contacting the Data Controller at e-mail set forth above.</text>
+    </view>
+
+    <view class="subtitle">7. Applicable retention periods</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] As a principle, the Data Controller is committed to ensure that your Data will be processed for the time strictly necessary to fulfill the purposes mentioned above.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >You might find here below more detailed information about the retention periods provided for by the Data Controller as regard to each purpose of the processing:</text>
+    </view>
+
+    <view class="paragraph">
+        <text user-select="true">(a)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >for the purpose of satisfying your request(s), your Data will be processed:</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[clients only] as long as a contractual relationship between you and the Data Controller is in place, that being said until the price for products/services purchased and delivered has been successfully paid in the full due amount in favor of the Data Controller, and there is no pending open debit payment entry. Thereafter, your Data will be stored for a period of 11 years either for the purpose of being compliant with legal obligations, or for the defense of the Data Controller's rights only;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[prospects only] for the time strictly necessary to properly follow up your request(s) and provide you with the assistance, information and support you might have asked for. Thereafter, your Data will be stored for a period of 11 years either for the purpose of being compliant with legal obligations, or for the defense of the Data Controller's rights only;</text>
+    </view>
+
+    <view class="paragraph">
+        <text user-select="true">(b)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] for the purpose of fulfilling legal obligations, your Data will be processed and stored by the Data Controller for the time necessary to comply with said legal obligations;</text>
+    </view>
+
+    <view class="paragraph">
+        <text user-select="true">(c)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[clients only] for the purpose of sending customer satisfaction communications and/or invitations to surveys - whether they be relevant to a specific purchase or order - your Data will be processed for the time strictly necessary to ask for your feedback following a specific order you placed, a purchase you might have made, or the particular products/services you ordered/bought. Once a consumer satisfaction communication/invitation to survey is sent with reference to a specific order you placed, a purchase you might have made or the products/services you ordered/bought, you will no longer receive further communication of this kind regarding said order/purchase or the relevant products/services you ordered/bought; however, a new customer satisfaction communication/invitation to survey dedicated to a specific product/service might be sent in case you place another order or purchase. In parallel, as to the sending of customer satisfaction communications and/or invitations to survey that are not specifically dedicated to a product or a service you purchased or ordered, but that are relevant to topics such as your general experience as a customer/client, the offering of the Data Controller, the industries to which you or the Data Controller operate, and/or to other themes or issues you might be interested, your Data might be processed as long as your contractual relationship - as defined under previous point a) - with the Data Controller is in place, and for the 24 months thereafter. In any case, you might decide, once and for all, to unsubscribe from receiving communications of both kinds at any time and free of charge, by exercising your right to object through the dedicated link you will find in the footer of each consumer satisfaction communication or invitation you might receive; in that case, the Data Controller will no longer process your data for this purpose in future;</text>
+    </view>
+
+    <view class="paragraph">
+        <text user-select="true">(d)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[prospects only] for the purpose of sending newsletters and/or marketing communications, your Data will be processed for 24 months following your latest active interaction with the Data Controller. In any case, at any time and free of charge, you might decide, once and for all, to stop receiving newsletters and/or marketing communications, by exercising your right to withdraw the consent previously given through the dedicated link you will find in the footer of each newsletter or marketing communication you might receive; in that case, the Data Controller will no longer process your data for this purpose in future;</text>
+    </view>
+
+    <view class="paragraph">
+        <text user-select="true">(e)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] for statistical analysis purposes, as a principle, for the time strictly necessary to make Data anonymous (indeed, as a rule, the Data Controller is committed to make Data anonymous and to process, where possible, only aggregated information in this context). On the other hand, should during certain analysis information is processed that falls within the definition of Data, Data will be processed for the time strictly necessary to complete said study. In any case, reports will contain only anonymous information. No time retention limit is provided for in case of report containing anonymous information only;</text>
+    </view>
+
+    <view class="paragraph">
+        <text user-select="true">(f)</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] for the purpose of preparing or performing corporate operations and restructuring, if the case be, your Data might be processed as long as your relationship - as defined under previous point a) – is in place, and for a maximum period of 11 years thereafter.</text>
+    </view>
+
+    <view class="subtitle">8. Your rights as data subject</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >[all] At any time, while the Data Controller is in possession of or processing your Data, as data subject, you have – as applicable, on a case by case basis, under GDPR or FADP – the following rights:</text>
+    </view>
+
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right of access</text>
+        <text
+            user-select="true"
+        >You have the right to obtain confirmation as to whether or not your Data is being processed, and, where that is the case, the right to access to the Data and to receive any information regarding said processing;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right of rectification</text>
+        <text
+            user-select="true"
+        >You have the right to obtain without undue delay the rectification of your Data, should it be inaccurate or incomplete;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right to erasure</text>
+        <text
+            user-select="true"
+        >Provided that the conditions laid down in the GDPR are met, you have the right to obtain the erasure of your Data from our records;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right to restriction of processing</text>
+        <text
+            user-select="true"
+        >Where certain conditions apply, you have the right to obtain from the Data Controller restriction of processing;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right of portability</text>
+        <text
+            user-select="true"
+        >You have the right to have Data held by the Data Controller transmitted to another data controller;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right to object</text>
+        <text
+            user-select="true"
+        >You have the right to object, on grounds relating to your particular situation, at any time to processing of your Data which is based on the legitimate interest of the Data Controller, including profiling, unless the Data Controller demonstrates compelling legitimate grounds for the processing which override the interests, rights and freedoms of the data subject or for the establishment, exercise or defense of legal claims;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right to withdraw the consent</text>
+        <text
+            user-select="true"
+        >You have the right to withdraw the consent previously given as regard to the processing of your Data, at any time, provided that the withdrawal of consent shall not affect the lawfulness of processing based on consent before its withdrawal;</text>
+    </view>
+    <view class="paragraph">
+        <text
+            class="text-bold"
+            user-select="true"
+        >Right to lodge a complaint before the supervisory authority</text>
+        <text
+            user-select="true"
+        >Should the Data Controller refuse to follow up to your request to exercise your rights, reason underpinning said refusal shall be provided to you. If need be, you have the right to lodge a complaint as set forth under the paragraph below.</text>
+    </view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Should you intend to exercise your rights as provided for, as applicable, by the GDPR or FADP, please contact the Data Controller at the following dedicated e-mail address</text>
+        <text
+            style="text-decoration: underline;"
+            user-select="true"
+        >https://datwyler.com/privacy-policy</text>
+    </view>
+
+    <view class="subtitle">9. Complaints</view>
+    <view class="paragraph">
+        <text
+            user-select="true"
+        >Should you wish to file a motion as to how your Data is being processed by the Data Controller, or as to how your complaint has been handled, you have the right to lodge a complaint directly before the competent data protection supervisory authority.</text>
+    </view>
+</view>

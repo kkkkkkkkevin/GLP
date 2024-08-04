@@ -1,0 +1,33 @@
+<view class="campaign-detail-container">
+    <datwyler-logo parent-container-class="parent-logo-container"></datwyler-logo>
+
+    <view class="title-container">
+        <view class="title">P.E.R.F.E.C.T. 全球网络研讨会</view>
+        <view class="title-bar"></view>
+    </view>
+
+    <view class="lecture-video-container">
+        <video
+            class="lecture-video"
+            object-fit="fill"
+            src="{{lecture.video.filePath}}"
+        />
+    </view>
+
+    <view class="lecture-poster-container">
+        <image
+            class="lecture-poster"
+            mode="aspectFill"
+            src="{{lecture.poster.filePath}}"
+        />
+    </view>
+
+    <view class="title-container">
+        <view class="title">嘉宾简介</view>
+        <view class="title-bar"></view>
+    </view>
+
+    <view class="speaker-name">{{lecture.speakerName}}</view>
+    <view class="speaker-title">{{lecture.speakerTitle}}</view>
+    <view class="speaker-desc">{{lecture.speakerDesc}}</view>
+</view>

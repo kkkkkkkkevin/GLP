@@ -1,0 +1,118 @@
+.campaign-list-container {
+    position: relative;
+    padding-top: 40rpx;
+}
+
+.parent-logo-container {
+    padding-right: 44rpx;
+    margin-bottom: 80rpx;
+}
+
+.title-container {
+    position: relative;
+}
+
+.title {
+    padding-bottom: 26rpx;
+    font-size: 36rpx;
+    font-weight: 700;
+    line-height: 48rpx;
+    text-align: center;
+}
+
+.title-bar {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 92rpx;
+    height: 12rpx;
+    background-color: #E71A10;
+    transform: translateX(-50%);
+}
+
+.banner-container {
+    margin: 80rpx 52rpx 0;
+}
+
+.banner {
+    display: block;
+    width: 646rpx;
+    height: 400rpx;
+}
+
+.seminar-container {
+    margin: 60rpx 52rpx 100rpx;
+    line-height: 42rpx;
+}
+
+.seminar-intro {
+    font-size: 28rpx;
+    font-weight: 700;
+}
+
+.seminar-list {
+    display: block;
+    margin: 34rpx 0;
+}
+
+.seminar-list .ul-list-item {
+    padding-left: 24rpx;
+    color: #707070
+}
+
+.seminar-list .ul-list-item .first-letter {
+    font-size: 32rpx;
+    font-weight: 700;
+}
+
+.paragraph {
+    font-size: 28rpx;
+    line-height: 42rpx;
+    color: #707070;
+}
+
+.lecture-container {
+    margin: 72rpx 52rpx 116rpx;
+}
+
+.lecture-list-item {
+    display: flex;
+    padding: 40rpx 0;
+    border-bottom: 2rpx solid #E6E6E6;
+}
+
+.lecture-list-item-left {
+    margin-right: 14rpx;
+}
+
+.lecture-name {
+    margin-bottom: 10rpx;
+    font-size: 28rpx;
+    font-weight: 700;
+    line-height: 38rpx;
+    color: #0091AE;
+}
+
+.lecture-desc {
+    margin-bottom: 20rpx;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    color: #707070;
+}
+
+.display-button {
+    width: 142rpx;
+    height: 56rpx;
+    font-size: 28rpx;
+    font-weight: 500;
+    line-height: 56rpx;
+    text-align: center;
+    border-radius: 38rpx;
+    color: #FFFFFF;
+    background-color: #E51E0B;
+}
+
+.display-button-disabled {
+    color: #707070;
+    background-color: #E6E6E6;
+}

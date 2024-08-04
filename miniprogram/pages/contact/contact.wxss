@@ -1,0 +1,36 @@
+.contact-container {
+    position: relative;
+    padding-top: 40rpx;
+}
+
+.parent-logo-container {
+    padding-right: 44rpx;
+    margin-bottom: 80rpx;
+}
+
+.contact-title-container {
+    position: relative;
+    margin-top: 80rpx;
+}
+
+.contact-title {
+    padding-bottom: 26rpx;
+    font-size: 36rpx;
+    font-weight: 700;
+    line-height: 48rpx;
+    text-align: center;
+}
+
+.contact-title-bar {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 92rpx;
+    height: 12rpx;
+    background-color: #E71A10;
+    transform: translateX(-50%);
+}
+
+.form-container {
+    margin: 32rpx 52rpx 114rpx;
+}

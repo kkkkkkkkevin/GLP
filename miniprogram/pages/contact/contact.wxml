@@ -1,0 +1,10 @@
+<view class="contact-container">
+    <datwyler-logo parent-container-class="parent-logo-container"></datwyler-logo>
+    <view class="contact-title-container">
+        <view class="contact-title">联系我们</view>
+        <view class="contact-title-bar"></view>
+    </view>
+    <view class="form-container">
+        <contact-form></contact-form>
+    </view>
+</view>

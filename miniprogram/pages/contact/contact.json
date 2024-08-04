@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "contact-form": "/components/contact-form/contact-form",
+    "datwyler-logo": "/components/datwyler-logo/datwyler-logo"
+  }
+}
