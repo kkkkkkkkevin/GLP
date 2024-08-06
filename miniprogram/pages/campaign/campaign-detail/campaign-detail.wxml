@@ -11,6 +11,7 @@
             class="lecture-video"
             object-fit="fill"
             src="{{lecture.video.filePath}}"
+            wx:if="{{bIsLectureLoaded}}"
         />
     </view>
 

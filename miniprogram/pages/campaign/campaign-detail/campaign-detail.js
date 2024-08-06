@@ -7,6 +7,7 @@ Page({
    */
   data: {
     lecture: {},
+    bIsLectureLoaded: false,
   },
 
   /**
@@ -18,6 +19,7 @@ Page({
       .then(res => {
         this.setData({
           lecture: res,
+          bIsLectureLoaded: true,
         });
       });
   },
