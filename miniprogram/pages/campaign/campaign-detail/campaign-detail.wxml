@@ -28,7 +28,13 @@
         <view class="title-bar"></view>
     </view>
 
-    <view class="speaker-name">{{lecture.speakerName}}</view>
-    <view class="speaker-title">{{lecture.speakerTitle}}</view>
-    <view class="speaker-desc">{{lecture.speakerDesc}}</view>
+    <view class="speaker-name">
+        <text>{{lecture.speakerName}}</text>
+    </view>
+    <view class="speaker-title">
+        <text>{{lecture.speakerTitle}}</text>
+    </view>
+    <view class="speaker-desc">
+        <text>{{lecture.speakerDesc}}</text>
+    </view>
 </view>
