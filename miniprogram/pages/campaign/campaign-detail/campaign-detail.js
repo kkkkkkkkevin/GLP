@@ -1,4 +1,5 @@
 const { getLecture } = require('../../../api/document');
+const { FILE_BASE } = require('../../../environment');
 
 Page({
 
@@ -8,6 +9,10 @@ Page({
   data: {
     lecture: {},
     bIsLectureLoaded: false,
+    bShowVideoMask: true,
+    videoMaskSrc: FILE_BASE + '/player.jpg',
+    videoContext: null,
+    videoTime: 0,
   },
 
   /**
@@ -17,9 +22,12 @@ Page({
     const { id } = options;
     getLecture(id)
       .then(res => {
+        const { wbLectureId } = res;
+        const time = wx.getStorageSync(`lecture${wbLectureId}`);
         this.setData({
           lecture: res,
           bIsLectureLoaded: true,
+          videoTime: time || 0,
         });
       });
   },
@@ -28,7 +36,7 @@ Page({
    * 生命周期函数--监听页面初次渲染完成
    */
   onReady () {
-
+    this.data.videoContext = wx.createVideoContext('lectureVideo');
   },
 
   /**
@@ -42,14 +50,14 @@ Page({
    * 生命周期函数--监听页面隐藏
    */
   onHide () {
-
+    this._storeVideoTime();
   },
 
   /**
    * 生命周期函数--监听页面卸载
    */
   onUnload () {
-
+    this._storeVideoTime();
   },
 
   /**
@@ -71,5 +79,37 @@ Page({
    */
   onShareAppMessage () {
 
+  },
+
+  onMetadataLoaded (e) {
+    const { detail } = e;
+    const { duration } = detail;
+    const { bShowVideoMask, videoContext, videoTime } = this.data;
+    if (!bShowVideoMask) {
+      return;
+    }
+    // hide video mask
+    this.setData({
+      bShowVideoMask: false,
+    });
+    // restore progress from last time
+    if (videoContext && videoTime < duration) {
+      videoContext.seek(videoTime);
+    }
+  },
+
+  onTimeUpdate (e) {
+    const { detail } = e;
+    const { currentTime } = detail;
+    this.data.videoTime = Math.floor(currentTime);
+  },
+
+  _storeVideoTime () {
+    const { lecture, videoTime } = this.data;
+    const { wbLectureId } = lecture;
+    wx.setStorage({
+      key: `lecture${wbLectureId}`,
+      data: videoTime,
+    });
   },
 });

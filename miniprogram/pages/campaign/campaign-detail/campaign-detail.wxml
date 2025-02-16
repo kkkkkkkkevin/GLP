@@ -8,11 +8,21 @@
 
     <view class="lecture-video-container">
         <video
+            bindloadedmetadata="onMetadataLoaded"
+            bindtimeupdate="onTimeUpdate"
             class="lecture-video"
+            id="lectureVideo"
             object-fit="fill"
             src="{{lecture.video.filePath}}"
             wx:if="{{bIsLectureLoaded}}"
         />
+        <view
+            class="lecture-video-mask"
+            style="background-image: url({{videoMaskSrc}})"
+            wx:if="{{bShowVideoMask}}"
+        >
+            <view class="loading-circle"></view>
+        </view>
     </view>
 
     <view class="lecture-poster-container">
@@ -35,6 +45,6 @@
         <text>{{lecture.speakerTitle}}</text>
     </view>
     <view class="speaker-desc">
-        <text>{{lecture.speakerDesc}}</text>
+        <text user-select="true">{{lecture.speakerDesc}}</text>
     </view>
 </view>
