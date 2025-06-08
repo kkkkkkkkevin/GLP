@@ -1,6 +1,7 @@
 let BASE_URL;
 let ENV;
 const FILE_BASE = 'https://mttm002.com/api/v1/files';
+const PARLLAY_URL = "https://api.parllay.cn/v2.1";
 
 // const env = 'dev';
 const env = 'pro';
@@ -17,4 +18,5 @@ module.exports = {
     BASE_URL,
     ENV,
     FILE_BASE,
+    PARLLAY_URL,
 };
