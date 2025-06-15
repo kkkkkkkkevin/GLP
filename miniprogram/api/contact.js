@@ -35,9 +35,7 @@ function saveContact (data, bShowLoading = false) {
                 id,
                 lastName: firstName, // 姓
                 phone,
-                phoneGroup: [phone],
                 email,
-                emailGroup: [email],
                 companyName: company,
                 position: title,
                 remark: note,
@@ -50,16 +48,22 @@ function saveContact (data, bShowLoading = false) {
             });
         })
         .then(() => {
-            return parllayRequest(`/crm/contact/${id}`, PUT, {
-                phones: [
-                    {
-                        "number": phone,
-                        "area": "+86",
-                        "countryCode": "CN",
-                        "verify": false
-                    }
-                ]
-            });
+            return Promise.all([
+                parllayRequest(`/crm/contact/${id}`, PUT, {
+                    emailGroup: [email],
+                }),
+                parllayRequest(`/crm/contact/${id}`, PUT, {
+                    phoneGroup: [phone],
+                    phones: [
+                        {
+                            "number": phone,
+                            "area": "+86",
+                            "countryCode": "CN",
+                            "verify": false
+                        }
+                    ]
+                }),
+            ]);
         })
         .then((res) => {
             console.log('PUT response: ', res);
