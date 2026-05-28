@@ -11,7 +11,7 @@ if (env === 'dev') {
     ENV = 'cloud1-3gcdj2k5133a85bd';
 } else {
     BASE_URL = 'https://mttm002.com/api';
-    ENV = 'datwyler-prod-9gvxqsjfa251c868';
+    ENV = 'cloud1-d6gz50aeccfccffd9';
 }
 
 module.exports = {
