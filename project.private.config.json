@@ -1,10 +1,31 @@
 {
+  "miniprogramRoot": "miniprogram/",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "compileType": "miniprogram",
   "setting": {
     "compileHotReLoad": true
   },
   "condition": {
     "miniprogram": {
       "list": [
+        {
+          "name": "pages/glp1-form/glp1-form",
+          "pathName": "pages/glp1-form/glp1-form",
+          "query": "scene=source%3Dmolecular_city&skipEmail=1",
+          "launchMode": "default",
+          "scene": null,
+          "partialCompile": {
+            "enabled": true,
+            "pages": []
+          }
+        },
+        {
+          "name": "pages/glp1-form/glp1-form",
+          "pathName": "pages/glp1-form/glp1-form",
+          "query": "scene=source%3Dmolecular_city&skipEmail=1",
+          "launchMode": "default",
+          "scene": null
+        },
         {
           "name": "Standard",
           "pathName": "pages/manufacture-standard/manufacture-standard",

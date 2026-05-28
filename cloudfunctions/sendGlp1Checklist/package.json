@@ -1,0 +1,6 @@
+{
+  "name": "send-glp1-checklist",
+  "version": "1.0.0",
+  "description": "Send the Datwyler GLP-1 assurance checklist PDF by SMTP relay.",
+  "main": "index.js"
+}

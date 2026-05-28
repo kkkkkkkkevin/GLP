@@ -40,9 +40,9 @@
     "minifyWXML": true,
     "useStaticServer": true
   },
-  "appid": "wxc72e55c551f7dd5f",
+  "appid": "wx299d821dde157bde",
   "projectname": "quickstart-wx-cloud",
-  "libVersion": "3.8.7",
+  "libVersion": "3.16.0",
   "cloudfunctionTemplateRoot": "cloudfunctionTemplate/",
   "condition": {
     "search": {
@@ -85,6 +85,13 @@
           "name": "Campaign",
           "pathName": "pages/campaign/campaign-list/campaign-list",
           "query": "",
+          "scene": null
+        },
+        {
+          "id": 900,
+          "name": "DEBUG GLP-1 Form",
+          "pathName": "pages/glp1-form/glp1-form",
+          "query": "scene=source%3Dmolecular_city&skipEmail=1",
           "scene": null
         }
       ]

@@ -1,0 +1,9 @@
+{
+  "name": "create-glp1-form-wxacode",
+  "version": "1.0.0",
+  "description": "Generate an official WeChat mini-program code for the GLP-1 form page.",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "latest"
+  }
+}

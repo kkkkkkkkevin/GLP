@@ -3,6 +3,7 @@
     "pages/manufacture-standard/manufacture-standard",
     "pages/document/document",
     "pages/contact/contact",
+    "pages/glp1-form/glp1-form",
     "pages/campaign/campaign-detail/campaign-detail",
     "pages/campaign/campaign-list/campaign-list",
     "pages/privacy-statement/privacy-statement"

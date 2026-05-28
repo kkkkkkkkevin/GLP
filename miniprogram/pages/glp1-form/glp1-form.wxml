@@ -1,0 +1,107 @@
+<view class="page container">
+  <view class="hero">
+    <view class="hero-top">
+      <view class="badge">DATWYLER · GLP-1 FORM</view>
+      <button class="home-btn" bindtap="returnHome">返回首页</button>
+    </view>
+    <view class="title">用户信息填写</view>
+    <view class="desc">请完整填写以下字段，提交后 PDF 手册将自动发送至您的邮箱。此页面仅通过专属二维码进入。</view>
+  </view>
+
+  <view class="form-card">
+    <view class="field">
+      <view class="label"><text class="required">*</text>姓名</view>
+      <view class="label-en">Name</view>
+      <input
+        class="input"
+        data-key="name"
+        value="{{form.name}}"
+        placeholder="请输入姓名"
+        maxlength="20"
+        type="text"
+        bindinput="onInput"
+        bindblur="onBlur"
+      />
+      <view class="err" wx:if="{{errors.name}}">{{errors.name}}</view>
+    </view>
+
+    <view class="field">
+      <view class="label"><text class="required">*</text>公司</view>
+      <view class="label-en">Company</view>
+      <input
+        class="input"
+        data-key="company"
+        value="{{form.company}}"
+        placeholder="请输入公司名称"
+        maxlength="50"
+        type="text"
+        bindinput="onInput"
+        bindblur="onBlur"
+      />
+      <view class="err" wx:if="{{errors.company}}">{{errors.company}}</view>
+    </view>
+
+    <view class="field">
+      <view class="label"><text class="required">*</text>职位</view>
+      <view class="label-en">Title</view>
+      <input
+        class="input"
+        data-key="title"
+        value="{{form.title}}"
+        placeholder="请输入职位"
+        maxlength="30"
+        type="text"
+        bindinput="onInput"
+        bindblur="onBlur"
+      />
+      <view class="err" wx:if="{{errors.title}}">{{errors.title}}</view>
+    </view>
+
+    <view class="field">
+      <view class="label"><text class="required">*</text>行业</view>
+      <view class="label-en">Industry</view>
+      <picker mode="selector" range="{{industries}}" value="{{industryIndex < 0 ? 0 : industryIndex}}" bindchange="onIndustryChange">
+        <view class="input picker {{form.industry ? '' : 'placeholder'}}">{{form.industry || '请选择行业'}}</view>
+      </picker>
+      <view class="err" wx:if="{{errors.industry}}">{{errors.industry}}</view>
+    </view>
+
+    <view class="field">
+      <view class="label"><text class="required">*</text>邮箱</view>
+      <view class="label-en">Email</view>
+      <input
+        class="input"
+        data-key="email"
+        value="{{form.email}}"
+        placeholder="请输入邮箱"
+        maxlength="80"
+        type="text"
+        bindinput="onInput"
+        bindblur="onBlur"
+      />
+      <view class="err" wx:if="{{errors.email}}">{{errors.email}}</view>
+    </view>
+
+    <view class="field">
+      <view class="label">手机号（选填）</view>
+      <view class="label-en">Phone (Optional)</view>
+      <input
+        class="input"
+        data-key="phone"
+        value="{{form.phone}}"
+        placeholder="请输入手机号（可选）"
+        maxlength="11"
+        type="number"
+        bindinput="onInput"
+        bindblur="onBlur"
+      />
+      <view class="err" wx:if="{{errors.phone}}">{{errors.phone}}</view>
+    </view>
+
+    <button class="submit-btn" disabled="{{!canSubmit || submitting}}" bindtap="submit">
+      {{submitting ? '提交中...' : '提交信息'}}
+    </button>
+  </view>
+
+  <view class="privacy">您的信息仅用于展会客户对接，不做其他商业用途。</view>
+</view>
